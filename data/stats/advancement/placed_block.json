@@ -1,0 +1,11 @@
+{
+  "_copyright": "Copyright (c) 2026 Avie - https://avie.cc/ - Avie Terms & Conditions 1.0",
+  "criteria": {
+    "placed_block": {
+      "trigger": "minecraft:placed_block"
+    }
+  },
+  "rewards": {
+    "function": "stats:placed"
+  }
+}
