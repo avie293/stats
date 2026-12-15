@@ -11,7 +11,7 @@ execute if score @s stats_config matches 100..108 run scoreboard players operati
 execute if score @s stats_config matches 200..208 run scoreboard players operation #list stats.data = #stat stats.data
 execute if score @s stats_config matches 300..308 run scoreboard players operation #below_name stats.data = #stat stats.data
 
-execute if score @s stats_config matches 100 run scoreboard objectives setdisplay sidebar.team.white
+execute if score @s stats_config matches 100 run scoreboard objectives setdisplay sidebar
 execute if score @s stats_config matches 200 run scoreboard objectives setdisplay list
 execute if score @s stats_config matches 300 run scoreboard objectives setdisplay below_name
 
@@ -24,5 +24,4 @@ function stats:config/display {id:6,objective:"stats_level"}
 function stats:config/display {id:7,objective:"stats_xp"}
 function stats:config/display {id:8,objective:"stats_distance"}
 
-function stats:team/update
 function stats:config

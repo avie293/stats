@@ -3,7 +3,6 @@
 
 execute unless entity @a run return 0
 
-execute as @a[scores={stats_toggle=1..}] run function stats:toggle
 execute as @a[scores={stats_me=1..}] run function stats:me
 execute as @a[scores={stats_menu=1..}] run function stats:menu
 execute as @a[scores={stats_config=1..}] run function stats:config/click

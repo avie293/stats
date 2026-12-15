@@ -11,23 +11,13 @@
     {
       "type": "minecraft:plain_message",
       "contents": {
-        "text": "Personal settings. They only affect you.",
+        "text": "Your stats are only shown to you.",
         "color": "gray"
       },
       "width": 300
     }
   ],
   "actions": [
-    {
-      "label": {
-        "text": "Show / hide the scoreboard"
-      },
-      "width": 250,
-      "action": {
-        "type": "minecraft:run_command",
-        "command": "trigger stats_toggle"
-      }
-    },
     {
       "label": {
         "text": "Show my stats in chat"

@@ -11,7 +11,6 @@ scoreboard objectives add stats_level dummy {"text":"Level","color":"gold"}
 scoreboard objectives add stats_xp dummy {"text":"XP","color":"gold"}
 scoreboard objectives add stats_distance dummy {"text":"Blocks traveled","color":"gold"}
 
-scoreboard objectives add stats_toggle trigger
 scoreboard objectives add stats_me trigger
 scoreboard objectives add stats_menu trigger
 scoreboard objectives add stats_config trigger
@@ -27,7 +26,8 @@ scoreboard players add #sidebar stats.data 0
 scoreboard players add #list stats.data 0
 scoreboard players add #below_name stats.data 0
 
-data modify storage stats:data colors set value ["ff5556","ff8c41","ffc147","f9f876","b5e556","5fd069","2ec4b6","4cc9f5","4895e3","6a7cf2","9d6bf3","c77df0","f15bb3","ff85a2","c9a273","8fb8a6"]
-
 function stats:distance/setup
 function stats:mined/setup
+
+execute if score #last_id stats.data matches 1.. unless score #format stats.data matches 2.. run function stats:legacy/migrate
+scoreboard players set #format stats.data 2
